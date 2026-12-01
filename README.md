@@ -67,11 +67,11 @@ I'm an **ICT, Computer Science & Robotics teacher** in Bangkok with **6+ years i
 
 From my blog on tech, teaching and building software:
 
+- [Harvard Studied 3.3 Million Students: Phone Bans Buy Back 1–2 Weeks of Learning a Year](https://rayjoshuaa-portfolio.pages.dev/blog/harvard-phone-ban-33-million-students)
 - [No AI, No Search: Google Told Schools to Accept Its AI or Lose the Search Bar](https://rayjoshuaa-portfolio.pages.dev/blog/google-no-ai-no-search-schools)
 - [136,471 Stars and Still Free: The Hand-Drawn Whiteboard Every Teacher Needs](https://rayjoshuaa-portfolio.pages.dev/blog/excalidraw-whiteboard-teachers)
 - [1.2 Billion People Ask ChatGPT Every Week — Now Your Business Can Claim Its Own Profile](https://rayjoshuaa-portfolio.pages.dev/blog/chatgpt-business-hub-claim-your-profile)
 - [52 Studies on AI in Schools, One Clear Rule: Ask It to Teach, Not to Do the Work](https://rayjoshuaa-portfolio.pages.dev/blog/stanford-scale-52-studies-ai-k12)
-- [The Hour of Code Is Now the Hour of AI — and This Year Your Students Build Their Own Game](https://rayjoshuaa-portfolio.pages.dev/blog/hour-of-ai-2026-start-building)
 
 ---
 
