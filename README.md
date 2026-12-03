@@ -67,11 +67,11 @@ I'm an **ICT, Computer Science & Robotics teacher** in Bangkok with **6+ years i
 
 From my blog on tech, teaching and building software:
 
+- [TypeScript Just Passed Python as GitHub's #1 Language — and AI Did It](https://rayjoshuaa-portfolio.pages.dev/blog/typescript-beats-python-octoverse-2025)
 - [Your Lesson Notes Can Talk Back: 5 Gemini Notebook Tricks That Save Teachers Hours](https://rayjoshuaa-portfolio.pages.dev/blog/gemini-notebook-teachers-5-tricks)
 - [Harvard Studied 3.3 Million Students: Phone Bans Buy Back 1–2 Weeks of Learning a Year](https://rayjoshuaa-portfolio.pages.dev/blog/harvard-phone-ban-33-million-students)
 - [No AI, No Search: Google Told Schools to Accept Its AI or Lose the Search Bar](https://rayjoshuaa-portfolio.pages.dev/blog/google-no-ai-no-search-schools)
 - [136,471 Stars and Still Free: The Hand-Drawn Whiteboard Every Teacher Needs](https://rayjoshuaa-portfolio.pages.dev/blog/excalidraw-whiteboard-teachers)
-- [1.2 Billion People Ask ChatGPT Every Week — Now Your Business Can Claim Its Own Profile](https://rayjoshuaa-portfolio.pages.dev/blog/chatgpt-business-hub-claim-your-profile)
 
 ---
 
