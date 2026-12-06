@@ -67,11 +67,11 @@ I'm an **ICT, Computer Science & Robotics teacher** in Bangkok with **6+ years i
 
 From my blog on tech, teaching and building software:
 
+- [80,559 Stars and Still Free: OBS Studio Turns Your Laptop Into a Lesson-Recording Studio](https://rayjoshuaa-portfolio.pages.dev/blog/obs-studio-free-lesson-recorder-teachers)
 - [Meta's December 2 Rule: Skip the AI Label and Your Posts Stop Reaching New People](https://rayjoshuaa-portfolio.pages.dev/blog/meta-ai-label-rule-december-2026)
 - [48% of Small Business AI Tasks Now Run on Their Own — and 1 in 5 Firms Already Paid for It in a Breach](https://rayjoshuaa-portfolio.pages.dev/blog/hatz-ai-half-smb-tasks-autonomous)
 - [TypeScript Just Passed Python as GitHub's #1 Language — and AI Did It](https://rayjoshuaa-portfolio.pages.dev/blog/typescript-beats-python-octoverse-2025)
 - [Your Lesson Notes Can Talk Back: 5 Gemini Notebook Tricks That Save Teachers Hours](https://rayjoshuaa-portfolio.pages.dev/blog/gemini-notebook-teachers-5-tricks)
-- [Harvard Studied 3.3 Million Students: Phone Bans Buy Back 1–2 Weeks of Learning a Year](https://rayjoshuaa-portfolio.pages.dev/blog/harvard-phone-ban-33-million-students)
 
 ---
 
