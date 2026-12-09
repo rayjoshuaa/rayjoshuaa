@@ -15,15 +15,12 @@
 
 <p align="center">
   <b>🚀 Open to collaborations</b> — education projects, CMS websites, social media management, and custom web development.<br>
-  Reach me at <a href="https://mail.google.com/mail/?view=cm&fs=1&to=rayjoshua432@gmail.com">rayjoshua432@gmail.com</a> or on <a href="https://www.linkedin.com/in/rayjoshua432">LinkedIn</a>.
+  Reach me at <a href="https://mail.google.com/mail/?view=cm&fs=1&to=rayjoshua432@gmail.com">rayjoshua432@gmail.com</a> or on <a href="https://line.me/ti/p/~duswaaaa">LINE</a>.
 </p>
 
 <p align="center">
   <a href="https://rayjoshuaa-portfolio.pages.dev">
     <img src="https://img.shields.io/badge/Portfolio-rayjoshuaa--portfolio.pages.dev-2F81F7?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" />
-  </a>
-  <a href="https://www.linkedin.com/in/rayjoshua432">
-    <img src="https://img.shields.io/badge/LinkedIn-Ray_Joshua-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   <a href="https://mail.google.com/mail/?view=cm&fs=1&to=rayjoshua432@gmail.com">
     <img src="https://img.shields.io/badge/Email-rayjoshua432@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
@@ -204,7 +201,7 @@ From my blog on tech, teaching and building software:
       <td width="50%" valign="top">
         <h3 align="center">📰 Daily Notes on AI, ICT & Robotics</h3>
         <p align="center">Three posts a day for teachers — AI news, free tools and classroom resources, with a clay-diorama visual style.</p>
-        <p align="center"><a href="https://www.linkedin.com/in/rayjoshua432"><b>Follow on LinkedIn →</b></a></p>
+        <p align="center"><a href="https://rayjoshuaa-portfolio.pages.dev/blog"><b>Read the daily notes →</b></a></p>
       </td>
       <td width="50%" valign="top">
         <h3 align="center">⏱️ ClassTimer+</h3>
@@ -233,7 +230,7 @@ From my blog on tech, teaching and building software:
 ## 🎯 My 2026 Focus
 
 - Growing the SIAMIS computing program and its lesson-plan platform
-- Publishing daily notes on AI, ICT and robotics for teachers on LinkedIn
+- Publishing daily notes on AI, ICT and robotics for teachers on my blog
 - Building small, useful apps for teachers — and shipping them in public
 ---
 
@@ -252,7 +249,7 @@ From my blog on tech, teaching and building software:
 
 ## 📬 Let's Connect
 
-The fastest ways to reach me are [LinkedIn](https://www.linkedin.com/in/rayjoshua432) and [LINE](https://line.me/ti/p/~duswaaaa). I post daily notes on AI, ICT and robotics in education on [LinkedIn](https://www.linkedin.com/in/rayjoshua432), and I write longer pieces on my [blog](https://rayjoshuaa-portfolio.pages.dev/blog). For project inquiries, email works too: [rayjoshua432@gmail.com](https://mail.google.com/mail/?view=cm&fs=1&to=rayjoshua432@gmail.com).
+The fastest ways to reach me are [LINE](https://line.me/ti/p/~duswaaaa) and email. I post daily notes on AI, ICT and robotics in education on my [blog](https://rayjoshuaa-portfolio.pages.dev/blog) and my [Facebook Page](https://www.facebook.com/rayjoshuaa/). For project inquiries, email works too: [rayjoshua432@gmail.com](https://mail.google.com/mail/?view=cm&fs=1&to=rayjoshua432@gmail.com).
 
 ---
 
@@ -260,7 +257,6 @@ The fastest ways to reach me are [LinkedIn](https://www.linkedin.com/in/rayjoshu
   <i>"More things are wrought by prayer than this world dreams of."</i><br>
   <sub>— Alfred Lord Tennyson</sub><br><br>
   <a href="https://rayjoshuaa-portfolio.pages.dev"><b>Portfolio</b></a> ·
-  <a href="https://www.linkedin.com/in/rayjoshua432"><b>LinkedIn</b></a> ·
   <a href="https://mail.google.com/mail/?view=cm&fs=1&to=rayjoshua432@gmail.com"><b>Email</b></a> ·
   <a href="https://x.com/ry_devs"><b>X</b></a> ·
   <a href="https://line.me/ti/p/~duswaaaa"><b>LINE</b></a>
