@@ -64,11 +64,11 @@ I'm an **ICT, Computer Science & Robotics teacher** in Bangkok with **6+ years i
 
 From my blog on tech, teaching and building software:
 
+- [Facebook Page Link Limit: Two Links a Month, Then $49.99 to Link to Your Own Website](https://rayjoshuaa-portfolio.pages.dev/blog/facebook-page-two-link-limit-meta-one)
 - [7,200 Students, 19 Universities: AI in Education Raised Exam Scores Only When Teachers Designed It](https://rayjoshuaa-portfolio.pages.dev/blog/teacher-designed-ai-7200-students-exams)
 - [Formula 1 Is the Next LEGO League Season — and Your Students Build the Grand Prix, Not Just the Car](https://rayjoshuaa-portfolio.pages.dev/blog/lego-league-shift-f1-season)
 - [WordPress 7.2 'Vince' Is Out — 5 Things to Do Before You Update Your School or Business Website](https://rayjoshuaa-portfolio.pages.dev/blog/wordpress-7-2-vince-update-checklist)
 - [The AI Tutor Made Students Work Harder — and Stress Them Out More](https://rayjoshuaa-portfolio.pages.dev/blog/ai-tutor-human-teacher-cambridge-149-students)
-- [AI Coding Agents Pass Only 60% of Web Checks — Chrome, Firefox and Edge Just Teamed Up to Fix That](https://rayjoshuaa-portfolio.pages.dev/blog/modern-web-guidance-1-0-ai-coding-agents)
 
 ---
 
