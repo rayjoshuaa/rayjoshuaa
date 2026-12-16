@@ -64,11 +64,11 @@ I'm an **ICT, Computer Science & Robotics teacher** in Bangkok with **6+ years i
 
 From my blog on tech, teaching and building software:
 
+- [Teacher Feedback Adds 6 Months of Progress — and Talking to Students Beats Marking Everything](https://rayjoshuaa-portfolio.pages.dev/blog/teacher-feedback-6-months-progress)
+- [24 Studies, 3,005 Students: Handwritten Notes Beat Typed Notes — and Reviewing Them Doubles the Edge](https://rayjoshuaa-portfolio.pages.dev/blog/handwritten-notes-vs-typed-notes-24-studies)
 - [Don't Use AI Just Because It's There: Ireland's New AI Guidance for Schools Draws the Line](https://rayjoshuaa-portfolio.pages.dev/blog/ireland-ai-guidance-schools-dos-donts)
 - [33,460 Stars and Still Free: Anki Flashcards Show Students What They Are About to Forget](https://rayjoshuaa-portfolio.pages.dev/blog/anki-spaced-repetition-flashcards-teachers)
 - [Facebook Page Link Limit: Two Links a Month, Then $49.99 to Link to Your Own Website](https://rayjoshuaa-portfolio.pages.dev/blog/facebook-page-two-link-limit-meta-one)
-- [7,200 Students, 19 Universities: AI in Education Raised Exam Scores Only When Teachers Designed It](https://rayjoshuaa-portfolio.pages.dev/blog/teacher-designed-ai-7200-students-exams)
-- [Formula 1 Is the Next LEGO League Season — and Your Students Build the Grand Prix, Not Just the Car](https://rayjoshuaa-portfolio.pages.dev/blog/lego-league-shift-f1-season)
 
 ---
 
