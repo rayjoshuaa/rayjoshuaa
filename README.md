@@ -64,11 +64,11 @@ I'm an **ICT, Computer Science & Robotics teacher** in Bangkok with **6+ years i
 
 From my blog on tech, teaching and building software:
 
+- [3 Google Business Profile Buttons to Fix Before Christmas — Booking, Chat and Holiday Hours](https://rayjoshuaa-portfolio.pages.dev/blog/google-business-profile-3-buttons-christmas)
 - [65% of Small Businesses Skipped a Hire Because of AI — Freelancers, Sell the Part AI Can't Do](https://rayjoshuaa-portfolio.pages.dev/blog/small-business-ai-first-hire-65-percent-hostinger)
 - [One Click From Blocks to Real Python: BitsWorkbench Ends the Either-Or in Robotics Class](https://rayjoshuaa-portfolio.pages.dev/blog/bitsworkbench-blocks-python-robotics-classroom)
 - [Teacher Feedback Adds 6 Months of Progress — and Talking to Students Beats Marking Everything](https://rayjoshuaa-portfolio.pages.dev/blog/teacher-feedback-6-months-progress)
 - [24 Studies, 3,005 Students: Handwritten Notes Beat Typed Notes — and Reviewing Them Doubles the Edge](https://rayjoshuaa-portfolio.pages.dev/blog/handwritten-notes-vs-typed-notes-24-studies)
-- [Don't Use AI Just Because It's There: Ireland's New AI Guidance for Schools Draws the Line](https://rayjoshuaa-portfolio.pages.dev/blog/ireland-ai-guidance-schools-dos-donts)
 
 ---
 
