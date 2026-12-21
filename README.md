@@ -64,11 +64,11 @@ I'm an **ICT, Computer Science & Robotics teacher** in Bangkok with **6+ years i
 
 From my blog on tech, teaching and building software:
 
+- [252 Security Fixes in 3 Days: The Chrome Security Update Your School Laptop Is Waiting On](https://rayjoshuaa-portfolio.pages.dev/blog/chrome-252-security-fixes-3-days-restart)
 - [99,241 Stars and Still Free: Stirling PDF Gives Teachers 50+ PDF Tools Without Uploading Student Files](https://rayjoshuaa-portfolio.pages.dev/blog/stirling-pdf-50-free-tools-teachers)
 - [3 Google Business Profile Buttons to Fix Before Christmas — Booking, Chat and Holiday Hours](https://rayjoshuaa-portfolio.pages.dev/blog/google-business-profile-3-buttons-christmas)
 - [65% of Small Businesses Skipped a Hire Because of AI — Freelancers, Sell the Part AI Can't Do](https://rayjoshuaa-portfolio.pages.dev/blog/small-business-ai-first-hire-65-percent-hostinger)
 - [One Click From Blocks to Real Python: BitsWorkbench Ends the Either-Or in Robotics Class](https://rayjoshuaa-portfolio.pages.dev/blog/bitsworkbench-blocks-python-robotics-classroom)
-- [Teacher Feedback Adds 6 Months of Progress — and Talking to Students Beats Marking Everything](https://rayjoshuaa-portfolio.pages.dev/blog/teacher-feedback-6-months-progress)
 
 ---
 
