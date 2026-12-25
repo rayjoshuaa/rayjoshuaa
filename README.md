@@ -64,11 +64,11 @@ I'm an **ICT, Computer Science & Robotics teacher** in Bangkok with **6+ years i
 
 From my blog on tech, teaching and building software:
 
+- [4,243 Schools, $4 a Student: Give AI to Teachers, Not Students, and Scores Rose](https://rayjoshuaa-portfolio.pages.dev/blog/teacher-facing-ai-4243-schools-4-dollars)
 - [Arduino UNO R4 Minima Is In: 80,000 Kits Later, Your Old Classroom Boards Still Work](https://rayjoshuaa-portfolio.pages.dev/blog/arduino-uno-r4-minima-education-kits-80000)
 - [PHP 8.2 Security Fixes End December 31 — Check Your WordPress Site Before the New Year](https://rayjoshuaa-portfolio.pages.dev/blog/php-8-2-ends-december-31-wordpress-check)
 - [53 Real Classrooms, 7,303 Students: Retrieval Practice Works, But Only When You Match the Test](https://rayjoshuaa-portfolio.pages.dev/blog/retrieval-spacing-interleaving-53-classroom-studies)
 - [252 Security Fixes in 3 Days: The Chrome Security Update Your School Laptop Is Waiting On](https://rayjoshuaa-portfolio.pages.dev/blog/chrome-252-security-fixes-3-days-restart)
-- [99,241 Stars and Still Free: Stirling PDF Gives Teachers 50+ PDF Tools Without Uploading Student Files](https://rayjoshuaa-portfolio.pages.dev/blog/stirling-pdf-50-free-tools-teachers)
 
 ---
 
