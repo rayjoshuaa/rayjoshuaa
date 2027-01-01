@@ -64,11 +64,11 @@ I'm an **ICT, Computer Science & Robotics teacher** in Bangkok with **6+ years i
 
 From my blog on tech, teaching and building software:
 
+- [28% of Small Businesses Using AI Now Use AI Agents — Freelancers, Sell the Starting Point](https://rayjoshuaa-portfolio.pages.dev/blog/ai-agents-small-business-28-percent-gusto)
 - [81 Million Kids Learned With micro:bit in 10 Years — The Next 19 Million Need a Wider Door](https://rayjoshuaa-portfolio.pages.dev/blog/microbit-81-million-10-years-accessible-coding)
 - [Inclusive Teaching Is 5 Everyday Moves — Not an Easier Worksheet](https://rayjoshuaa-portfolio.pages.dev/blog/inclusive-teaching-5-universal-approaches-eef)
 - [134 Studies, 37,839 Students: Active Learning Needs More Than a Third of Your Lesson](https://rayjoshuaa-portfolio.pages.dev/blog/active-learning-third-of-lesson-134-studies)
 - [17 Students, 1 Computer: Thailand's Open Schools Plan Starts With That Number](https://rayjoshuaa-portfolio.pages.dev/blog/thailand-17-students-1-computer-open-schools)
-- [4,062 GitHub Stars for Thonny, the Python Editor That Shows Beginners Every Step](https://rayjoshuaa-portfolio.pages.dev/blog/thonny-python-ide-beginners-teachers)
 
 ---
 
